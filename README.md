@@ -30,7 +30,7 @@ Currently looking for a backend internship.
 **Seat booking API built for a ticket rush**
 
 1,000 virtual users, 10 seats, exactly 10 bookings.<br>
-Four locking strategies, benchmarked side by side with k6.
+Four locking strategies, benchmarked with k6.
 
 ![Java](https://img.shields.io/badge/Java_17-ED8B00?logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?logo=springboot&logoColor=white)
