@@ -62,7 +62,7 @@ Safe under concurrent spends, retries and expiry batches.
 **Webhook delivery with at-least-once guarantees**
 
 Transactional outbox, so events survive a Redis outage.<br>
-Jittered retries, circuit breaking per endpoint, SSRF checks.
+Jittered retries, circuit breakers and SSRF checks.
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?logo=nestjs&logoColor=white)
