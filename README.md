@@ -4,7 +4,7 @@
 
 Backend-focused CS student in South Korea
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-minsdevs.github.io-0d1117?style=for-the-badge&logo=githubpages&logoColor=white)](https://minsdevs.github.io)
+[![Portfolio](https://img.shields.io/badge/Portfolio-minsdevs.github.io-1f6feb?style=for-the-badge&logo=githubpages&logoColor=white)](https://minsdevs.github.io)
 ![Open to internships](https://img.shields.io/badge/Open_to-Backend_internships-2ea043?style=for-the-badge)
 
 </div>
